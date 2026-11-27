@@ -1,0 +1,11 @@
+
+streamlit
+pymupdf
+chromadb
+sentence-transformers
+rank-bm25
+pytesseract
+pillow
+requests
+pytest
+numpy
